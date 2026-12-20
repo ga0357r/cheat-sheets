@@ -90,6 +90,7 @@ php artisan make:seeder LeagueSeeder
 php artisan migrate                          # run migrations
 php artisan migrate:rollback                 # undo last batch
 php artisan migrate:fresh --seed             # wipe and reseed (dev only)
+php artisan migrate:fresh --seeder=SeederName
 php artisan route:list                       # list every route
 php artisan tinker                           # REPL, like the browser console
 php artisan config:clear && php artisan cache:clear
